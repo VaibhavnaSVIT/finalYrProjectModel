@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+domain_classification/
+domain_specific_classification/
+venv/
+check_GPU_with_tf.ipynb
+imgs_from_google/
